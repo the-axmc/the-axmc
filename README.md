@@ -1,84 +1,46 @@
-<!-- PIXEL HEADER -->
+# andlopvic
 
-<p align="center">
-  <img
-    src="https://readme-typing-svg.herokuapp.com?font=Press+Start+2P&size=13&pause=1400&color=00C896&center=true&vCenter=true&width=760&lines=web3%20builder;AI%20agents;retro%20pixel%20energy"
-    alt="Typing SVG"
-  />
-</p>
+CTO at GoMarket. Founder of [axmc](https://axmc.xyz).
 
----
+I build prediction-market infrastructure on Solana: order books, settlement, and the oracles that decide outcomes.
 
-## 🕹️ about me
+## Current work
 
-hey, i'm **andlopvic**.
+### axmc
 
-I build onchain apps, test economic systems, and ship products for communities, events, and real use cases.
+An oracle for questions a price feed cannot answer: who said what, what happened, what a document says. Anyone, person or AI agent, posts an answer with a bond behind it. If nobody objects within the challenge window, it settles. If someone does, a staked court rules by commit-reveal vote, with appeals to a larger panel.
 
-Usually that means:
+- Five Solana programs in Rust/Anchor: oracle, staking, court, cross-chain emitter and a reference market
+- A `no_std` protocol core with no dependencies, shared by the programs and a WebAssembly build
+- An attack simulator that generates the protocol's spec and economics: 13 scenarios, 29 invariants, none open
+- Final answers issued as typed receipts over Wormhole, verified on EVM chains by a Solidity contract
+- No protocol token
 
-- writing smart contracts
-- connecting frontends to wallets
-- building with EVM tools
-- testing governance and asset flows
-- turning messy ideas into something people can actually use
+[Site](https://axmc.xyz) · [App](https://app.axmc.xyz) · [Docs](https://docs.axmc.xyz)
 
-I like things that feel clear, useful, and a little experimental.
+### GoMarket
 
----
+A prediction market on Solana. I lead engineering and the migration from an LMSR automated market maker to a central limit order book: an on-chain exchange program, off-chain matching and settlement services, external security audits, and market-maker onboarding.
 
-## ⚙️ stack
+- Technical review of every change to the exchange
+- A public WebSocket market-data feed, written in Rust
+- A market-maker bot, written in Python
 
-<p>
-  <img src="https://img.shields.io/badge/Solidity-111111?style=for-the-badge&logo=solidity&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-111111?style=for-the-badge&logo=typescript&logoColor=3178C6" />
-  <img src="https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=3776AB" />
-  <img src="https://img.shields.io/badge/Next.js-111111?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-111111?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Viem-111111?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
-  <img src="https://img.shields.io/badge/Wagmi-111111?style=for-the-badge&logo=webauthn&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hardhat-111111?style=for-the-badge&logo=ethereum&logoColor=F7DF1E" />
-  <img src="https://img.shields.io/badge/Foundry-111111?style=for-the-badge&logo=ethereum&logoColor=white" />
-  <img src="https://img.shields.io/badge/IPFS-111111?style=for-the-badge&logo=ipfs&logoColor=65C2CB" />
-  <img src="https://img.shields.io/badge/OpenClaw-111111?style=for-the-badge&logo=openai&logoColor=white" />
-</p>
+## Selected projects
 
----
+| Project | Description |
+| --- | --- |
+| [Cairox](https://github.com/the-axmc/Cairox) | Prediction market protocol native to Starknet |
+| [conclave](https://github.com/the-axmc/conclave) | Multi-agent decision engine with structured debates, scored plans and probability traces |
+| [BarnLend](https://github.com/the-axmc/BarnLend) | Lending against tokenized real-world collateral, with a median oracle and per-asset risk curves |
+| [zk-coupon](https://github.com/the-axmc/zk-coupon) | Zero-knowledge proof of allowlist membership, built with Circom and SnarkJS |
 
-## 📟 now
+## Stack
 
-```txt
-> writing contracts
-> testing app flows
-> cleaning architecture
-> learning more rust
-> making things less confusing
-```
+**Languages:** Rust, TypeScript, Python, Solidity, SQL
+**On-chain:** Solana (Anchor), EVM (Foundry), Wormhole
+**Off-chain:** Node.js, Django, PostgreSQL, Redis, gRPC, WebSockets, AWS
 
----
+## Contact
 
-## contribution
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/the-axmc/the-axmc/output/github-contribution-grid-snake-dark.svg" alt="snake animation" />
-</p>
-
----
-
-##  links
-
-- website: [axmc.xyz](https://axmc.xyz)
-
----
-
-## open to
-
-- hackathons
-- collabs
-- weird but useful protocol ideas
-- open source work
-- products that need on-chain logic without the fluff
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=the-axmc&label=profile+views&color=0e75b6&style=flat" />
-</p>
+[LinkedIn](https://linkedin.com/in/andlopvic) · [X](https://x.com/andlopvic)
