@@ -2,29 +2,16 @@
 
 CTO at GoMarket. Founder of [axmc](https://axmc.xyz).
 
-I build prediction-market infrastructure on Solana: order books, settlement, and the oracles that decide outcomes.
+I build prediction-market infrastructure on Solana: order books, settlement, and the oracles that decide outcomes. I care most about the parts where a mistake costs someone money, so I spend as much time trying to break a design as building it.
 
 ## Current work
 
-### axmc
-
-An oracle for questions a price feed cannot answer: who said what, what happened, what a document says. Anyone, person or AI agent, posts an answer with a bond behind it. If nobody objects within the challenge window, it settles. If someone does, a staked court rules by commit-reveal vote, with appeals to a larger panel.
-
-- Five Solana programs in Rust/Anchor: oracle, staking, court, cross-chain emitter and a reference market
-- A `no_std` protocol core with no dependencies, shared by the programs and a WebAssembly build
-- An attack simulator that generates the protocol's spec and economics: 13 scenarios, 29 invariants, none open
-- Final answers issued as typed receipts over Wormhole, verified on EVM chains by a Solidity contract
+**[axmc](https://axmc.xyz)** is an oracle for questions a price feed cannot answer. Answers are posted with a bond, and disputes go to a staked court.
+- Five Solana programs in Rust/Anchor, with a Solidity verifier for EVM chains
+- Every economic parameter is tested by an attack simulator: 13 scenarios, 29 invariants, none open
 - No protocol token
 
-[Site](https://axmc.xyz) · [App](https://app.axmc.xyz) · [Docs](https://docs.axmc.xyz)
-
-### GoMarket
-
-A prediction market on Solana. I lead engineering and the migration from an LMSR automated market maker to a central limit order book: an on-chain exchange program, off-chain matching and settlement services, external security audits, and market-maker onboarding.
-
-- Technical review of every change to the exchange
-- A public WebSocket market-data feed, written in Rust
-- A market-maker bot, written in Python
+**GoMarket** is a prediction market on Solana. I lead engineering and its move from an automated market maker to an on-chain order book, including the security audits and market-maker integrations.
 
 ## Selected projects
 
